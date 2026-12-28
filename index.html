@@ -1,1 +1,86 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17120f">
+  <title>ZAMELUNE | Luxury Romantic</title>
+  <meta name="description" content="ZAMELUNE - Luxury Romantic Collection">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#" class="logo">ZAMELUNE</a>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+    <button class="cart-button" id="cartButton">
+      السلة <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">ELEGANCE IN EVERY DETAIL</span>
+        <h1>أناقة تليق<br>بكل لحظة</h1>
+        <p>اكتشفوا عالم ZAMELUNE حيث تلتقي الفخامة بالرومانسية.</p>
+        <a href="#products" class="primary-button">اكتشف المجموعة</a>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <span class="eyebrow">OUR COLLECTION</span>
+        <h2>اكتشف مجموعتنا</h2>
+        <p>اختيارات أنيقة صُممت لتترك أثراً جميلاً.</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <p class="loading">جاري تحميل المنتجات...</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <span class="eyebrow">THE ZAMELUNE TOUCH</span>
+      <h2>الجمال في التفاصيل</h2>
+      <p>في ZAMELUNE، نؤمن أن كل اختيار يحمل لمسة خاصة من الأناقة.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>نحن هنا لمساعدتك</h2>
+      <p>يسعدنا تواصلك معنا للإجابة عن استفساراتك.</p>
+    </section>
+  </main>
+
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-panel">
+      <button class="close-cart" id="closeCart">×</button>
+      <h2>سلة المشتريات</h2>
+      <div id="cartItems"></div>
+      <div id="cartTotal">المجموع: 0 DH</div>
+
+      <form id="checkoutForm">
+        <input name="customer_name" placeholder="الاسم الكامل" required>
+        <input name="phone" type="tel" placeholder="رقم الهاتف" required>
+        <input name="city" placeholder="المدينة" required>
+        <textarea name="address" placeholder="العنوان بالتفصيل" required></textarea>
+        <button type="submit" class="primary-button">تأكيد الطلب</button>
+      </form>
+      <p id="checkoutMessage"></p>
+    </div>
+  </div>
+
+  <footer>
+    <a href="#home" class="logo">ZAMELUNE</a>
+    <p>© 2026 ZAMELUNE. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
